@@ -1,5 +1,11 @@
 # Beta link health audit
 
+# TutorView full-library export
+
+- [ ] Harvest every public catalog page and provider-returned file metadata, preserving native classes and source links.
+- [ ] Validate the requested JSON schema, reconcile counts, and deliver the library and audit files.
+
+
 - [x] Add a read-only, resumable checker with per-host pacing and conservative classifications.
 - [x] Deliver the complete 39,885-document missing/review report without pruning during the audit.
 - [ ] Prune exactly 557 repeated-404/410 entries, retain 4,147 review entries, and rebuild Beta menus/counts and Fresh TV lessons.
