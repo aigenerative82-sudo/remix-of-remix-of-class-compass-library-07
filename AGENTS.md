@@ -32,6 +32,7 @@ use the editor.
 
 ## Imported application
 - TutorView exports use the read-only resumable offline harvester, retain source-native classes and provider-returned URLs, and never derive or test gated media links; metadata access does not establish download permission.
+- TutorView Beta uses fixed per-class lazy JSON snapshots imported with scripts/import-tutorview-beta.py and provider-page-only actions, so metadata never grants file access or expands the proxy allowlist.
 - Beta link audits use the read-only, resumable offline health checker; require repeated 404/410 for missing reports and keep access/transient failures separate to avoid unsafe pruning.
 - Preserve the repository application's routes, shared library/Fresh TV/radio shell, styles, and public catalogs; the user requested the app, not GitHub's page.
 - Keep target TanStack and platform configuration versions unchanged when merging source dependencies, to retain hosting compatibility.

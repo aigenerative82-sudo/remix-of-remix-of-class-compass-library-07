@@ -348,5 +348,170 @@
   "key": "tertiary",
   "label": "Tertiary",
   "count": 2075
+ },
+ {
+  "key": "tv-top",
+  "label": "Top Class",
+  "count": 105
+ },
+ {
+  "key": "tv-middle",
+  "label": "Middle Class",
+  "count": 91
+ },
+ {
+  "key": "tv-baby",
+  "label": "Baby Class",
+  "count": 82
+ },
+ {
+  "key": "tv-p7",
+  "label": "Primary seven",
+  "count": 1612
+ },
+ {
+  "key": "tv-p6",
+  "label": "Primary six",
+  "count": 495
+ },
+ {
+  "key": "tv-p5",
+  "label": "Primary five",
+  "count": 458
+ },
+ {
+  "key": "tv-p4",
+  "label": "Primary four",
+  "count": 421
+ },
+ {
+  "key": "tv-p3",
+  "label": "Primary three",
+  "count": 355
+ },
+ {
+  "key": "tv-p2",
+  "label": "Primary two",
+  "count": 288
+ },
+ {
+  "key": "tv-p1",
+  "label": "Primary one",
+  "count": 291
+ },
+ {
+  "key": "tv-secondary-advanced-level-sciences",
+  "label": "Advanced Level Sciences",
+  "count": 584
+ },
+ {
+  "key": "tv-secondary-advanced-level-arts",
+  "label": "Advanced Level Arts",
+  "count": 1544
+ },
+ {
+  "key": "tv-secondary-ordinary-level",
+  "label": "Ordinary level",
+  "count": 4376
+ },
+ {
+  "key": "tv-vocational-nursing-and-midwifery",
+  "label": "NURSING AND MIDWIFERY",
+  "count": 3
+ },
+ {
+  "key": "tv-vocational-masters-in-business-administration",
+  "label": "Masters in Business Administration",
+  "count": 2
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-mathematics",
+  "label": "Bachelor Of Science in Mathematics",
+  "count": 10
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-speech-language-therapy",
+  "label": "Bachelor Of Science In Speech & Language Therapy",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-post-graduate-diploma-in-information-technolgy",
+  "label": "Post Graduate Diploma In Information Technolgy",
+  "count": 4
+ },
+ {
+  "key": "tv-tertiary-post-graduate-diploma-data-communications-software-eng",
+  "label": "Post Graduate Diploma Data Communications & Software Eng",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-information-systems",
+  "label": "Bachelor Of Information Systems",
+  "count": 2
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-social-work-and-social-administration",
+  "label": "BACHELOR OF SOCIAL WORK AND SOCIAL ADMINISTRATION",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-development-studies",
+  "label": "BACHELOR OF DEVELOPMENT STUDIES",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-finance",
+  "label": "BACHELOR OF SCIENCE FINANCE",
+  "count": 4
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-business-administration",
+  "label": "BACHELOR OF BUSINESS ADMINISTRATION",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-business-statistics",
+  "label": "BACHELOR OF SCIENCE IN BUSINESS STATISTICS",
+  "count": 9
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-library-and-information-science",
+  "label": "BACHELOR OF LIBRARY AND INFORMATION SCIENCE",
+  "count": 7
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-software-engineering",
+  "label": "BACHELOR OF SCIENCE IN SOFTWARE ENGINEERING",
+  "count": 1030
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-computer-science",
+  "label": "BACHELOR OF SCIENCE IN COMPUTER SCIENCE",
+  "count": 632
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-information-technology",
+  "label": "BACHELOR OF INFORMATION TECHNOLOGY",
+  "count": 19
+ },
+ {
+  "key": "tv-tertiary-master-of-statistics",
+  "label": "MASTER OF STATISTICS",
+  "count": 1
+ },
+ {
+  "key": "tv-tertiary-master-of-science-in-information-systems",
+  "label": "MASTER OF SCIENCE IN INFORMATION SYSTEMS",
+  "count": 2
+ },
+ {
+  "key": "tv-tertiary-master-of-science-in-data-communications-and-software-engine",
+  "label": "MASTER OF SCIENCE IN DATA COMMUNICATIONS AND SOFTWARE ENGINE",
+  "count": 12
+ },
+ {
+  "key": "tv-tertiary-bachelor-of-science-in-petroleum-geosciences-and-production",
+  "label": "Bachelor Of Science In Petroleum Geosciences And Production",
+  "count": 96
  }
 ]

@@ -2,8 +2,9 @@
 
 # TutorView full-library export
 
-- [ ] Harvest every public catalog page and provider-returned file metadata, preserving native classes and source links.
-- [ ] Validate the requested JSON schema, reconcile counts, and deliver the library and audit files.
+- [x] Harvest every public catalog page and provider-returned file metadata, preserving native classes and source links.
+- [x] Validate 12,540 unique records and deliver the library and audit JSON files; 12,317 provider file URLs and 223 without file URLs.
+- [x] Import all records into TutorView's Beta menu; verify search/reload, append loading, source-only links, phone layout, existing Asbat listing, 44 regression tests and four harvester tests. Nothing published.
 
 
 - [x] Add a read-only, resumable checker with per-host pacing and conservative classifications.

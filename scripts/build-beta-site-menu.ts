@@ -4,6 +4,7 @@ import { BETA_SITES, OTHER_BETA_SITE, betaSiteOf } from '../src/lib/beta-sites';
 import { isVisibleDocument } from '../src/lib/document-formats';
 import { isLibraryDownloadLink } from '../src/lib/test-document-proxy';
 import { youtubeLesson } from '../src/lib/youtube-links';
+import { tutorviewSource } from '../src/lib/tutorview';
 
 type Node = { label: string; href: string; children?: Node[] };
 const menuPath = 'src/data/navigation/menu.json';

@@ -21,6 +21,10 @@ const LegacyPage = lazy(() => import('@/components/legacy-page').then(module => 
 export const Route = createFileRoute('/new-documents/$category')({
   staticData: { sitemap: false },
   ssr: false,
+  validateSearch: (search: Record<string, unknown>): { q?: string; limit?: number } => ({
+    ...(typeof search['q'] === 'string' ? { q: search['q'] } : {}),
+    ...(typeof search['limit'] === 'number' && Number.isFinite(search['limit']) ? { limit: Math.floor(search['limit']) } : {}),
+  }),
   loader: async ({ params }) => {
     const entry = findNewDocumentsCategory(params.category);
     if (!entry) throw notFound();
