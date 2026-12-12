@@ -22,10 +22,18 @@ for (const top of grouped ? beta.children : [beta]) for (const section of top.ch
 }
 
 const counts = new Map<string, number>();
+// Imported fixed snapshots may introduce categories not present in the previous menu.
+const categories = JSON.parse(readFileSync('src/data/new-documents/index.json', 'utf8')) as { key: string; label: string }[];
+for (const entry of categories.filter(entry => entry.key.startsWith('tv-'))) {
+  if (seen.has(entry.key)) continue;
+  let section = sections.find(section => section.label === 'TutorView Classes');
+  if (!section) { section = { label: 'TutorView Classes', keys: [] }; sections.push(section); }
+  section.keys.push(entry); seen.add(entry.key);
+}
 for (const key of seen) {
   const items = JSON.parse(readFileSync(`src/data/new-documents/${key}.json`, 'utf8')) as { title: string; pdfUrl: string }[];
   for (const item of items) {
-    if (!(isVisibleDocument(item as never) || isLibraryDownloadLink(item.pdfUrl) || youtubeLesson(item.pdfUrl))) continue;
+    if (!(tutorviewSource(item as never) || isVisibleDocument(item as never) || isLibraryDownloadLink(item.pdfUrl) || youtubeLesson(item.pdfUrl))) continue;
     const id = `${betaSiteOf(item.pdfUrl).id}--${key}`;
     counts.set(id, (counts.get(id) ?? 0) + 1);
   }

@@ -10,6 +10,7 @@ import { useRouteStylesheets, warmRouteStylesheets } from '@/lib/route-styleshee
 import { findNewDocumentsCategory, loadNewDocuments } from '@/lib/new-documents';
 import { pageSeo } from '@/lib/page-seo';
 import { pageMeta } from '@/lib/site';
+import { TutorviewDocuments } from '@/components/tutorview-documents';
 
 // Beta test pages reuse the shared document-listing layout so new documents open with the exact same features.
 const TEMPLATE_PAGE = 'PrimaryFiveMTCPastPapers.html';
@@ -71,7 +72,9 @@ function NewDocumentsPage() {
     <>
       <div className="route-fade route-fade--in">
         <Suspense fallback={<DocumentsSkeleton />}>
-          {hasDirectDocumentLayout(result.data)
+          {result.repo.startsWith('tutorview--') || result.repo.startsWith('tv-')
+            ? <TutorviewDocuments key={result.repo} title={result.data.title} items={result.data.items} />
+            : hasDirectDocumentLayout(result.data)
             ? <LegacyDocumentPage key={result.repo} data={result.data} fragments={result.fragments} />
             : <LegacyPage key={result.repo} data={result.data} fragments={result.fragments} />}
         </Suspense>
