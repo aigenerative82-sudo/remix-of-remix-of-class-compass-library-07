@@ -31,7 +31,7 @@ use the editor.
 
 
 ## Imported application
-- Exotic Notes imports use offline sitemap metadata and fixed lazy category snapshots, with provider-page-only actions and no file proxy expansion; paid-file URLs are not exported or requested.
+- Exotic Notes Beta imports retain offline metadata, fixed lazy snapshots and provider-page-only actions without proxy expansion; standalone authorized exports may copy exact sitemap-listed file URLs via the harvester's explicit opt-in, never requesting file endpoints, so redistribution permission does not alter app access.
 - TutorView exports use the read-only resumable offline harvester, retain source-native classes and provider-returned URLs, and never derive or test gated media links; metadata access does not establish download permission.
 - TutorView Beta uses fixed per-class lazy JSON snapshots imported with scripts/import-tutorview-beta.py and provider-page-only actions, so metadata never grants file access or expands the proxy allowlist.
 - Beta link audits use the read-only, resumable offline health checker; require repeated 404/410 for missing reports and keep access/transient failures separate to avoid unsafe pruning.
