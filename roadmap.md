@@ -1,3 +1,8 @@
+# Exotic Notes public catalog
+
+- [x] Export 5,583 unique public sitemap document pages and deliver catalog and audit JSON; titles are slug-derived, and file URLs, prices and formats are unknown.
+- [x] Import 12 source-only Beta categories; verify 46 focused tests, two harvester tests, search/reload, 42-to-84 append, 360px layout and existing TutorView browsing. Nothing published.
+
 # Beta link health audit
 
 # TutorView full-library export

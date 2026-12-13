@@ -5,6 +5,7 @@ import { isLibraryDownloadLink } from './test-document-proxy';
 import { youtubeLesson } from './youtube-links';
 import { betaSiteOf, findBetaSite } from './beta-sites';
 import { tutorviewSource } from './tutorview';
+import { exoticnotesSource } from './exoticnotes';
 
 // Beta collection kept apart from the main catalog so it can be tested before integration.
 export type NewDocumentsCategory = { key: string; label: string; count: number };
@@ -29,6 +30,6 @@ export async function loadNewDocuments(key: string) {
   const { site, category, valid } = splitKey(key);
   const load = valid ? files[`../data/new-documents/${category}.json`] : undefined;
   if (!load) return null;
-  const visible = (await load()).default.filter(item => tutorviewSource(item) || isVisibleDocument(item) || isLibraryDownloadLink(item.pdfUrl) || youtubeLesson(item.pdfUrl));
+  const visible = (await load()).default.filter(item => exoticnotesSource(item) || tutorviewSource(item) || isVisibleDocument(item) || isLibraryDownloadLink(item.pdfUrl) || youtubeLesson(item.pdfUrl));
   return site ? visible.filter(item => betaSiteOf(item.pdfUrl).id === site.id) : visible;
 }

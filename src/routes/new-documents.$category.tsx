@@ -76,7 +76,9 @@ function NewDocumentsPage() {
     <>
       <div className="route-fade route-fade--in">
         <Suspense fallback={<DocumentsSkeleton />}>
-          {result.repo.startsWith('tutorview--') || result.repo.startsWith('tv-')
+          {result.repo.startsWith('exoticnotes--') || result.repo.startsWith('en-')
+            ? <TutorviewDocuments key={result.repo} title={result.data.title} items={result.data.items} provider="Exotic Notes" />
+            : result.repo.startsWith('tutorview--') || result.repo.startsWith('tv-')
             ? <TutorviewDocuments key={result.repo} title={result.data.title} items={result.data.items} />
             : hasDirectDocumentLayout(result.data)
             ? <LegacyDocumentPage key={result.repo} data={result.data} fragments={result.fragments} />

@@ -2258,6 +2258,66 @@
     "href": "#",
     "children": [
       {
+        "label": "Exotic Notes",
+        "href": "#",
+        "children": [
+          {
+            "label": "Exotic Notes Categories",
+            "href": "#",
+            "children": [
+              {
+                "label": "Reference Books & Syllabi — Other Documents",
+                "href": "/new-documents/exoticnotes--en-books-other-documents"
+              },
+              {
+                "label": "Nursery — Lesson Notes",
+                "href": "/new-documents/exoticnotes--en-nursery-lesson-notes"
+              },
+              {
+                "label": "Nursery — Past Papers",
+                "href": "/new-documents/exoticnotes--en-nursery-past-papers"
+              },
+              {
+                "label": "Nursery — Schemes Of Work",
+                "href": "/new-documents/exoticnotes--en-nursery-schemes-of-work"
+              },
+              {
+                "label": "Primary — Lesson Notes",
+                "href": "/new-documents/exoticnotes--en-primary-lesson-notes"
+              },
+              {
+                "label": "Primary — Past Papers",
+                "href": "/new-documents/exoticnotes--en-primary-past-papers"
+              },
+              {
+                "label": "Primary — Schemes Of Work",
+                "href": "/new-documents/exoticnotes--en-primary-schemes-of-work"
+              },
+              {
+                "label": "Secondary A-Level — Lesson Notes",
+                "href": "/new-documents/exoticnotes--en-secondary-a-level-lesson-notes"
+              },
+              {
+                "label": "Secondary A-Level — Past Papers",
+                "href": "/new-documents/exoticnotes--en-secondary-a-level-past-papers"
+              },
+              {
+                "label": "Secondary O-Level — Lesson Notes",
+                "href": "/new-documents/exoticnotes--en-secondary-o-level-lesson-notes"
+              },
+              {
+                "label": "Secondary O-Level — Past Papers",
+                "href": "/new-documents/exoticnotes--en-secondary-o-level-past-papers"
+              },
+              {
+                "label": "University — Past Papers",
+                "href": "/new-documents/exoticnotes--en-university-past-papers"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "label": "TutorView",
         "href": "#",
         "children": [

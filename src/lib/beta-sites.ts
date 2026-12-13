@@ -1,6 +1,7 @@
 // Source sites of the Beta collection; one definition shared by the menu generator and the Beta listing filter.
 export type BetaSite = { id: string; label: string; hosts: readonly string[] };
 export const BETA_SITES: readonly BetaSite[] = [
+  { id: 'exoticnotes', label: 'Exotic Notes', hosts: ['exoticnotes.com'] },
   { id: 'tutorview', label: 'TutorView', hosts: ['tutorview.net', 'api.tutorview.net'] },
   { id: 'asbat', label: 'Asbat', hosts: ['asbatdigitallibrary.org'] },
   { id: 'sharebility', label: 'Sharebility', hosts: ['sharebility.net', 'sharebility.b-cdn.net'] },

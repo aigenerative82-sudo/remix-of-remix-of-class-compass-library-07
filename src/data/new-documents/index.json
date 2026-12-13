@@ -513,5 +513,65 @@
   "key": "tv-tertiary-bachelor-of-science-in-petroleum-geosciences-and-production",
   "label": "Bachelor Of Science In Petroleum Geosciences And Production",
   "count": 96
+ },
+ {
+  "key": "en-books-other-documents",
+  "label": "Reference Books & Syllabi — Other Documents",
+  "count": 92
+ },
+ {
+  "key": "en-nursery-lesson-notes",
+  "label": "Nursery — Lesson Notes",
+  "count": 57
+ },
+ {
+  "key": "en-nursery-past-papers",
+  "label": "Nursery — Past Papers",
+  "count": 63
+ },
+ {
+  "key": "en-nursery-schemes-of-work",
+  "label": "Nursery — Schemes Of Work",
+  "count": 38
+ },
+ {
+  "key": "en-primary-lesson-notes",
+  "label": "Primary — Lesson Notes",
+  "count": 1696
+ },
+ {
+  "key": "en-primary-past-papers",
+  "label": "Primary — Past Papers",
+  "count": 1465
+ },
+ {
+  "key": "en-primary-schemes-of-work",
+  "label": "Primary — Schemes Of Work",
+  "count": 485
+ },
+ {
+  "key": "en-secondary-a-level-lesson-notes",
+  "label": "Secondary A-Level — Lesson Notes",
+  "count": 408
+ },
+ {
+  "key": "en-secondary-a-level-past-papers",
+  "label": "Secondary A-Level — Past Papers",
+  "count": 424
+ },
+ {
+  "key": "en-secondary-o-level-lesson-notes",
+  "label": "Secondary O-Level — Lesson Notes",
+  "count": 448
+ },
+ {
+  "key": "en-secondary-o-level-past-papers",
+  "label": "Secondary O-Level — Past Papers",
+  "count": 406
+ },
+ {
+  "key": "en-university-past-papers",
+  "label": "University — Past Papers",
+  "count": 1
  }
 ]
